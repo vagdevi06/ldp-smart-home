@@ -1,0 +1,16 @@
+mechanism,epsilon,metric,utility_value,macbook_ms,rpi4_est_ms,p95_ms,peak_mem_kb,cpu_pct,raw_bits,ldp_bits,overhead_pct,tvd
+Randomized Response,0.1,Frequency Error,0.0658,0.04583,0.4125,0.4335,65.06,0.1,1,1,0.0,
+Randomized Response,0.5,Frequency Error,0.0126,0.04582,0.4124,0.5603,63.0,0.1,1,1,0.0,
+Randomized Response,1.0,Frequency Error,0.0133,0.04832,0.4349,0.6626,62.95,0.1,1,1,0.0,
+Randomized Response,2.0,Frequency Error,0.0076,0.06023,0.5421,0.6302,62.94,0.1,1,1,0.0,
+Randomized Response,5.0,Frequency Error,0.0011,0.04411,0.397,0.5201,62.93,0.1,1,1,0.0,
+Piecewise Mechanism,0.1,Normalized MAE (%),53.29,0.06371,0.5734,0.8708,62.97,0.1,32,64,100.0,
+Piecewise Mechanism,0.5,Normalized MAE (%),48.54,0.05769,0.5192,0.6709,63.05,0.1,32,64,100.0,
+Piecewise Mechanism,1.0,Normalized MAE (%),40.73,0.05492,0.4943,0.5903,62.97,0.1,32,64,100.0,
+Piecewise Mechanism,2.0,Normalized MAE (%),24.13,0.05377,0.4839,0.5974,63.01,0.1,32,64,100.0,
+Piecewise Mechanism,5.0,Normalized MAE (%),4.83,0.05415,0.4873,0.5911,62.91,0.1,32,64,100.0,
+RAPPOR,0.1,F1-score / TVD,0.1157,0.07809,0.7029,0.8477,64.61,0.1,3,8,166.7,0.4168
+RAPPOR,0.5,F1-score / TVD,0.1245,0.12669,1.1402,1.9589,66.73,0.1,3,8,166.7,0.2601
+RAPPOR,1.0,F1-score / TVD,0.1355,0.08197,0.7377,0.8846,64.47,0.1,3,8,166.7,0.2461
+RAPPOR,2.0,F1-score / TVD,0.1894,0.07921,0.7129,0.8033,64.46,0.1,3,8,166.7,0.2183
+RAPPOR,5.0,F1-score / TVD,0.5588,0.0816,0.7344,0.8112,64.45,0.1,3,8,166.7,0.0995
